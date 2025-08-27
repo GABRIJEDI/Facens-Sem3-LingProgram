@@ -1,0 +1,1 @@
+Perdi a aula. Já tinha dado uma aprendida em HTML e CSS no primeiro semestre, mas esqueci parte das coisas, então peguei um codigo pronto só pra eu ver a sintaxe. Esse codigo não foi minha autoria. É só pra eu me basear e testar coisas.

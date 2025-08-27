@@ -1,0 +1,78 @@
+/* Estilos básicos para o corpo da página */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* O contêiner principal que vai usar o Grid */
+.container {
+    display: grid;
+    /* Define as áreas do layout. Você pode nomear as áreas como quiser. */
+    grid-template-areas:
+        "header header header"
+        "nav    main   aside"
+        "footer footer footer";
+    /* Define o tamanho das colunas. Duas de 1fr e uma do meio maior com 3fr. */
+    grid-template-columns: 1fr 3fr 1fr;
+    /* Define o espaçamento entre as linhas e colunas */
+    gap: 15px;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+/* Atribui cada elemento à sua área no Grid */
+header {
+    grid-area: header;
+    background-color: #f06292; /* Cor rosa */
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    grid-area: nav;
+    background-color: #ba68c8; /* Cor roxa */
+    padding: 20px;
+}
+
+main {
+    grid-area: main;
+    background-color: #9575cd; /* Cor roxa escura */
+    color: white;
+    padding: 20px;
+}
+
+aside {
+    grid-area: aside;
+    background-color: #4fc3f7; /* Cor azul claro */
+    padding: 20px;
+}
+
+footer {
+    grid-area: footer;
+    background-color: #81c784; /* Cor verde */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Estilos adicionais para melhorar a visualização */
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a {
+    color: black;
+}
